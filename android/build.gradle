@@ -1,0 +1,29 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+gradle.afterProject { project ->
+    if (project.name == "app") {
+        project.tasks.matching { task ->
+            def name = task.name.toLowerCase()
+            return name.contains("lintmodel") || name.contains("lint")
+        }.configureEach {
+            enabled = false
+        }
+    }
+}
+
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

@@ -1,0 +1,388 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:3680169989729544132",
+      "lastPropertyId": "2:6415597148816464743",
+      "name": "EnvEntity",
+      "properties": [
+        {
+          "id": "1:2463703188992735915",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6415597148816464743",
+          "name": "env_url",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:3899552341236009082",
+      "lastPropertyId": "45:6434014340050217716",
+      "name": "GetUserDetailResponseEntity",
+      "properties": [
+        {
+          "id": "1:3085420152062628579",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3986020094881977801",
+          "name": "parentId",
+          "type": 6
+        },
+        {
+          "id": "3:2183136526398773206",
+          "name": "firstName",
+          "type": 9
+        },
+        {
+          "id": "4:7240741809725910199",
+          "name": "lastName",
+          "type": 9
+        },
+        {
+          "id": "5:7219174446198270000",
+          "name": "userName",
+          "type": 9
+        },
+        {
+          "id": "6:6021472886968674152",
+          "name": "email",
+          "type": 9
+        },
+        {
+          "id": "7:2039401461121120782",
+          "name": "phoneNumber",
+          "type": 9
+        },
+        {
+          "id": "8:6349485428410205719",
+          "name": "age",
+          "type": 6
+        },
+        {
+          "id": "9:3272362482252149744",
+          "name": "dob",
+          "type": 9
+        },
+        {
+          "id": "10:2800256137413463222",
+          "name": "gender",
+          "type": 6
+        },
+        {
+          "id": "11:3959512562842749601",
+          "name": "roleType",
+          "type": 6
+        },
+        {
+          "id": "12:3903445178109181036",
+          "name": "profilePhoto",
+          "type": 9
+        },
+        {
+          "id": "13:8974252925144991371",
+          "name": "status",
+          "type": 6
+        },
+        {
+          "id": "14:6461453069652596153",
+          "name": "isDeleted",
+          "type": 6
+        },
+        {
+          "id": "15:1410755778472560294",
+          "name": "isblocked",
+          "type": 6
+        },
+        {
+          "id": "16:8370287056144321787",
+          "name": "resetPasswordKey",
+          "type": 9
+        },
+        {
+          "id": "17:8486338298613353996",
+          "name": "verifyEmailSend",
+          "type": 6
+        },
+        {
+          "id": "18:8493960158223358248",
+          "name": "verificationToken",
+          "type": 9
+        },
+        {
+          "id": "19:9182617598350056086",
+          "name": "otp",
+          "type": 9
+        },
+        {
+          "id": "20:489635320482575180",
+          "name": "otpExpiredAt",
+          "type": 9
+        },
+        {
+          "id": "21:3460549812289371398",
+          "name": "otpToken",
+          "type": 9
+        },
+        {
+          "id": "22:2251220657031696278",
+          "name": "otpVerified",
+          "type": 6
+        },
+        {
+          "id": "23:6493890146341293583",
+          "name": "createdAt",
+          "type": 9
+        },
+        {
+          "id": "24:3512179289034742389",
+          "name": "updatedAt",
+          "type": 9
+        },
+        {
+          "id": "25:4687454524176698632",
+          "name": "deletedAt",
+          "type": 9
+        },
+        {
+          "id": "26:1695293365225529538",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "27:28521676887450144",
+          "name": "userId",
+          "type": 9
+        },
+        {
+          "id": "28:7324681203376824896",
+          "name": "referenceCode",
+          "type": 9
+        },
+        {
+          "id": "29:3480518304827124284",
+          "name": "fullAddress",
+          "type": 9
+        },
+        {
+          "id": "30:2084862552750730729",
+          "name": "address",
+          "type": 9
+        },
+        {
+          "id": "31:3036000587393003583",
+          "name": "address2",
+          "type": 9
+        },
+        {
+          "id": "32:8169350881184496641",
+          "name": "area",
+          "type": 9
+        },
+        {
+          "id": "33:7365326298685461222",
+          "name": "city",
+          "type": 9
+        },
+        {
+          "id": "34:4957524725944879907",
+          "name": "country",
+          "type": 9
+        },
+        {
+          "id": "35:6072032688929991621",
+          "name": "state",
+          "type": 9
+        },
+        {
+          "id": "36:2390620316919832727",
+          "name": "zipCode",
+          "type": 9
+        },
+        {
+          "id": "37:5624530216325981273",
+          "name": "longitude",
+          "type": 9
+        },
+        {
+          "id": "38:5443767100311712264",
+          "name": "latitude",
+          "type": 9
+        },
+        {
+          "id": "39:5283785401987687877",
+          "name": "longOrg",
+          "type": 9
+        },
+        {
+          "id": "40:7087490839512209102",
+          "name": "roleid",
+          "type": 6
+        },
+        {
+          "id": "41:645032049178784993",
+          "name": "doctor",
+          "type": 9
+        },
+        {
+          "id": "42:927612341383051323",
+          "name": "profilePhotoUrl",
+          "type": 9
+        },
+        {
+          "id": "43:5471388712008620816",
+          "name": "countryCode",
+          "type": 9
+        },
+        {
+          "id": "44:4252945603497122802",
+          "name": "countryIsoCode",
+          "type": 9
+        },
+        {
+          "id": "45:6434014340050217716",
+          "name": "token",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:5844454082904914911",
+      "lastPropertyId": "3:9094656326739298886",
+      "name": "PivotEntity",
+      "properties": [
+        {
+          "id": "1:8277084898233470069",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:1753000294913630876",
+          "name": "userId",
+          "type": 6
+        },
+        {
+          "id": "3:9094656326739298886",
+          "name": "roleId",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:8613570049241084355",
+      "lastPropertyId": "7:7444644811770185418",
+      "name": "RoleEntity",
+      "properties": [
+        {
+          "id": "1:8045786824197592681",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:5889405755714489522",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:808189485563026867",
+          "name": "status",
+          "type": 6
+        },
+        {
+          "id": "4:3381669807635281800",
+          "name": "createdAt",
+          "type": 9
+        },
+        {
+          "id": "5:7533768020638463275",
+          "name": "updatedAt",
+          "type": 9
+        },
+        {
+          "id": "6:2617831854940706813",
+          "name": "userDetailId",
+          "type": 11,
+          "flags": 520,
+          "indexId": "1:7136679749429159483",
+          "relationTarget": "GetUserDetailResponseEntity"
+        },
+        {
+          "id": "7:7444644811770185418",
+          "name": "pivotId",
+          "type": 11,
+          "flags": 520,
+          "indexId": "2:396649456623681290",
+          "relationTarget": "PivotEntity"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "5:5631891177937059597",
+      "lastPropertyId": "3:2264263026039002371",
+      "name": "StoredCredentialsEntity",
+      "properties": [
+        {
+          "id": "1:1403802303655722409",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:5290573039315796085",
+          "name": "email",
+          "type": 9
+        },
+        {
+          "id": "3:2264263026039002371",
+          "name": "password",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "6:6336662401092720921",
+      "lastPropertyId": "2:8796731400331089640",
+      "name": "TokenEntity",
+      "properties": [
+        {
+          "id": "1:2543864690082914990",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:8796731400331089640",
+          "name": "token",
+          "type": 9
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "6:6336662401092720921",
+  "lastIndexId": "2:396649456623681290",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
